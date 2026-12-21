@@ -1,4 +1,4 @@
-# Systematic-Research-Project
+# Defence-Equity-Research
 Systematic equity research using alternative data, corporate fundamentals and market behaviour.
 
 Initial research hypothesis:
